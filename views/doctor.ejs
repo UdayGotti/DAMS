@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+  <link rel="stylesheet" href="style3.css">
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+      font-family: sans-serif;
+    }
+    body{
+      width: 100%;
+      background: #F4F4F9 ;
+      height: 100vh;
+      align-items: center;
+      min-height: 100vh;
+    }
+    
+    .wrapper{
+      margin-top: 50px;
+      width: 370px;
+      margin-left: 550px;
+      border: 2px solid rgba(255,255,255,0.2);
+      backdrop-filter: blur(20px);
+      box-shadow: 0 0 10px rgba(0 , 0 , 0 , 0.2);
+      color: #2E4057;
+      border-radius:10px;
+      padding: 30px 40px;
+    }
+    .wrapper h1{
+      width: 280px;
+      font-family: sans-serif;
+      text-align: center;
+      color: #2E4057;
+      font-size: 25px;
+      background-color: none;
+      border-radius: 10px;
+      margin: 2px;
+      margin-left: 20px;
+    }
+    .wrapper .input-box {
+      position: relative;
+      width: 100%;
+      height: 50px;
+      margin: 30px 0;
+    }
+    .wrapper input{
+      width: 300px;
+      height: 35px;
+      background: transparent;
+      border-bottom: 1px solid #000;
+      border-top:none;
+      border-right: none;
+      border-left: none;
+      color: #2E4057;
+      margin-top: 0px;
+      margin-left: 20px;
+      font-size: 15px;
+      letter-spacing: 1px;
+      font-family: sans-serif;
+    }
+
+    .input-box input::placeholder{
+      color: #2E4057;
+    }
+    .input-box i {
+      position:absolute;
+      right: 20px;
+      top: 30%;
+      transform: translateY(-50%);
+      font-size: 20px;
+    }
+    .wrapper .remember-forget{
+      display: flex;
+      justify-content: space-between;
+      font-size: 14.5px;
+      margin: -15px 0 15px;
+    }
+    .wrapper .remember-forget label{
+      margin-left: 20px;
+    }
+    .remember-forget label input{
+      accent-color: #2E4057;
+      margin-right: 3px;
+    }
+    .remember-forget a{
+      color: #2E4057;
+      text-decoration: none;
+    
+    }
+    .remember-forget a:hover{
+      text-decoration: underline;
+    }
+    .wrapper button{
+      width: 160px;
+      height: 40px;
+      left: 300px;
+      background: #000;
+      border: none;
+      margin-bottom: 10px;
+      margin-left: 80px;
+      margin-top: 20px;
+      font-size: 25px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.4s ease;
+    }
+    .wrapper button a{
+      text-decoration: none;
+    }
+    button p{
+      color: #F4F4F9;
+    }
+    .wrapper button:hover{
+      background-color: #CCCCCC;
+      color: #111;
+    }
+    button:hover p{
+      color: #111;
+    }
+    .wrapper input:focus{
+      outline: none;
+    }
+    .wrapper .register-link {
+      font-size: 14.5px;
+      text-align: center;
+      margin: 20px 0 15px;
+    }
+    .register-link p a {
+      color: #2E4057;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .register-link p a:hover{
+      text-decoration: underline;
+    }
+    .navbar{
+      width: 100%;
+      height: 80px;
+      margin: auto;
+      background-color: #2E4057;
+    }
+    .icon{
+      margin-left: 20px;
+      width: 400px;
+      float: left;
+      height: 70px;
+    }
+    .logo{
+      color:#ff7200;
+      font-size: 50px;
+      font-family: arial;
+      padding-left: 0%;
+      float: left;
+      margin-left: 20px;
+    }
+    .menu{
+      width: 400px;
+      float: left;
+      height: 70px;
+    }
+    ul{
+      float: left;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    ul li{
+      list-style: none;
+      margin-left: 72px;
+      margin-top: 35px;
+      font-size: 15px;
+    }
+    ul li a{
+      text-decoration: none;
+      color: #fff;
+      font-family: Arial;
+      font-weight: bold;
+      transition: 0.4s ease-in-out;
+    }
+    ul li a:hover{
+      color:#5F9EA0;
+    }
+    .icon img{
+      padding-top: 10px;
+      margin-left: 20px;
+      width: 60px;
+      float: left;
+      height: 60px;
+      border-radius: 50%;
+    }
+    h3{
+      font-family: cursive;
+    }
+    li p{
+      color:#F4F4F9;
+      font-family: cursive;
+      font-size: 15px;
+      text-align: center;
+    }
+  </style>
+
+</head>
+<body>
+  <div class="navbar">
+    <div class="icon">
+      <img src="https://i.ibb.co/Jw3s4X4X/Picsart-25-04-04-10-02-42-797.jpg" alt="">
+    </div>
+    <div class="menu">
+      <ul>
+       <li><a href="/homeicon">Home</a></li>
+       <li><a href="/checkappoint">CheckAppointment</a></li>
+       <li><p>SMART <br> APPOINTMENT</p></li>
+       <li><a href="/Contact">Contact</a></li>
+       <li><a href="/doclogin">Doctor</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrapper">
+    <form action="/dochome" method="POST">
+      <h1>Sign Up Your DAMS Account</h1>
+      <div class="input-box">
+        <input type="text" placeholder="Username" name="username" id="username" required>
+        <i class="bx bxs-user"></i>
+      </div>
+      <div class="input-box">
+        <input type="password" placeholder="password" name="userpass" id="userpass" required>
+        <i class="bx bxs-lock-alt" ></i>
+      </div>
+      <div class="remember-forget">
+        <label >
+          <a href="#"> Forget password</a>
+      </div>
+      <button type="submit" class="btn"><p>Login</p></button>
+    </form>
+    <% if(locals.warn) { %>
+      <h3 style=" color: red;"><%= warn %></h3>
+    <% } %>
+      <div class="register-link">
+        <p>Don't have an account? <a href="/registerpage">Register</a></p>
+      </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,236 @@
+*{margin: 0;
+  padding: 0;
+}
+.main{
+  width: 100%;
+  background: url(2.jpg);
+  background-position: center;
+  background-size:cover;
+  height: 100vh;
+}
+.navbar{
+  width: 1200px;
+  height: 75px;
+  margin: auto;
+}
+.icon{
+  width: 200px;
+  float: left;
+  height: 70px;
+}
+.logo{
+  color:#ff7200;
+  font-size: 50px;
+  font-family: arial;
+  padding-left: 0%;
+  float: left;
+  margin-top: 5px;
+  margin-left: -100px;
+  padding-top: 10px;
+}
+.menu{
+  width: 400px;
+  float: left;
+  height: 70px;
+}
+ul{
+  float: left;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+ul li{
+  list-style: none;
+  margin-left: 72px;
+  margin-top: 27px;
+  font-size: 14px;
+}
+ul li a{
+  text-decoration: none;
+  color: #fff;
+  font-family: Arial;
+  font-weight: bold;
+  transition: 0.4s ease-in-out;
+}
+ul li a:hover{
+  color:#ff7200;
+}
+.content{
+  width: 1200px;
+  height: auto;
+  margin-left: 50px;
+  color: #fff;
+  position: relative;
+}
+.content .par{
+  padding-left: 20px;
+  padding-bottom: 25px;
+  font-family: cursive ;
+  letter-spacing: 1.2px;
+  line-height: 30px; 
+  margin-top: 20px;
+}
+.content h1{
+  font-family: 'Times New Roman';
+  font-size: 50px;
+  padding-left: 15px;
+  margin-top: 5%;
+  letter-spacing: 2px;
+}
+.content .cn{
+  width: 160px;
+  height: 40px;
+  background: #ff7200;
+  border: none;
+  margin-bottom: 10px;
+  margin-left: 20px;
+  margin-top: 10px;
+  font-size: 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.4s ease;
+}
+.content .cn a{
+  text-decoration: none;
+  color: #000;
+  transition: 0.3s ease;
+}
+.cn:hover{
+  background-color: #fff;
+
+}
+.form{
+  width: 300px;
+  height: 500px;
+  background: linear-gradient(to top, rgba(0,0,0,0.5)50%,rgba(0,0,0,0.5)50%);
+  position: absolute;
+  top: -30px;
+  left: 1100px;
+  border-radius: 10px;
+  padding: 10px;
+
+}
+.form h2{
+  width: 280px;
+  font-family: sans-serif;
+  text-align: center;
+  color: #ff7200;
+  font-size: 20px;
+  background-color: #fff;
+  border-radius: 10px;
+  margin: 2px;
+  padding: 8px;
+}
+.form input{
+  width: 240px;
+  height: 35px;
+  background: transparent;
+  border-bottom: 1px solid #ff7200;
+  border-top:none;
+  border-right: none;
+  border-left: none;
+  color: #fff;
+  margin-top: 20px;
+  font-size: 15px;
+  letter-spacing: 1px;
+  font-family: sans-serif;
+}
+.form button{
+  width: 160px;
+  height: 30px;
+  left: 300px;
+  background: #ff7200;
+  border: none;
+  margin-bottom: 10px;
+  margin-left: 50px;
+  margin-top: 20px;
+  font-size: 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.4s ease;
+}
+.form button a{
+  text-decoration: none;
+}
+.form button:hover{
+  background-color: #fff;
+}
+.form input:focus{
+  outline: none;
+}
+
+::placeholder{
+  color: #fff;
+  font-family: Arial;
+};
+.form.link{
+  font-family: Arial;
+  font-size: 17px;
+  padding: 20px;
+  text-align: center;
+}
+.form.link a{
+  text-decoration: none;
+  color: #ff7200;
+}
+.liw{
+  padding-top: 15px;
+  padding-bottom: 15px;
+  text-align: center;
+}
+.para{
+  padding-left: 70px;
+  padding-bottom: 25px;
+  font-family: cursive ;
+  letter-spacing: 1.2px;
+  line-height: 30px; 
+  margin-top: 40px;
+}
+.btn{
+  width: 160px;
+  height: 40px;
+  left: 300px;
+  background: #ff7200;
+  border: none;
+  margin-bottom: 10px;
+  margin-left: 50px;
+  margin-top: 20px;
+  font-size: 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.4s ease;
+  padding-bottom: 10px;
+  padding-top: 10px;
+}
+.more button a{
+  text-decoration: none;
+}
+.more button:hover{
+  background-color: #fff;
+}
+.more input:focus{
+  outline: none;
+}
+.form select{
+  width: 240px;
+  height: 35px;
+  background-color: transparent;
+  border-bottom: 1px solid #ff7200;
+  border-top:none;
+  border-right: none;
+  border-left: none;
+  color: black;
+  margin-top: 20px;
+  font-size: 15px;
+  letter-spacing: 1px;
+  font-family: sans-serif
+}
+#speci{
+  color: #fff;
+}
+.form option{
+  color: #000;
+}
+#doc{
+  color: #fff;
+}

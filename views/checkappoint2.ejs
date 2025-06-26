@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+  <title>Check Appointment</title>
+
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+      font-family: sans-serif;
+    }
+    body{
+      background-color: #F4F4F9;
+      height: 100vh;
+      width: 100%;
+      background-position: center;
+      background-size:cover;
+    }
+    .homeicon{
+      padding-top: 10px;
+      padding-left: 10px;
+      height: 10px;
+    }
+    .homeicon i{
+       color: #fff;
+    }
+    .appoint{
+      margin-top: 50px;
+      margin-left: 350px;
+    }
+    .appoint-num h1{
+      font-family: cursive;
+      color: #2E4057;
+      font-size: 45px;
+    }
+    .name-check{
+      display: flex;
+      gap: 10px;
+      margin-top: 150px;
+    }
+    .name{
+      border-top: none;
+      border-left: none;
+      border-right: none;
+      border-color: #000;
+      margin-top: 50px;
+      left: 200px;
+    }
+    .name input{
+      width: 440px;
+      height: 35px;
+      background: transparent;
+      border-bottom: 1px solid #000;
+      border-top:none;
+      border-right: none;
+      border-left: none;
+      color: #000;
+      text-align: center;
+      margin-top: 20px;
+      font-size: 15px;
+      letter-spacing: 1px;
+      font-family: sans-serif;
+    }
+    input::placeholder{
+      color: #000;
+    }
+    button{
+      width: 160px;
+      height: 30px;
+      left: 300px;
+      background: #000;
+      border: none;
+      margin-left: 300px;
+      margin-top: 50px;
+      font-size: 18px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.4s ease;
+    }
+    button:hover{
+      background-color: #9eaec3;
+    }
+    button:hover p{
+      color: #2E4057;
+    }
+    button p{
+      color: white;
+    }
+    button a{
+      text-decoration: none;
+      color: white;
+    }
+    .about{
+      color: #fff;
+      display: flex;
+      gap: px;
+      margin-top: 143px;
+      padding-left: 450px;
+      padding-right: 235px;
+      padding-bottom: 95px;
+      background: linear-gradient(to top, rgba(0,0,0,0.5)50%,rgba(0,0,0,0.5)50%);
+      position: absolute;
+    }
+    h2{
+      margin-bottom: 10px ;
+      margin-top: 20px;
+    }
+    .tec{
+      width: 200px;
+    }
+    .address{
+      width: 250px;
+    }
+    .address p{
+      margin-top: 10px;
+    }
+    table {
+        width: 80%;
+        margin: 20px auto;
+        border-collapse: collapse;
+        text-align: center;
+        font-family: Arial, sans-serif;
+    }
+    th, td {
+        border: 1px solid #ddd;
+        padding: 10px;
+    }
+    th {
+        background-color: #f4f4f4;
+        font-weight: bold;
+    }
+    tr:nth-child(even) {
+        background-color: #f9f9f9;
+    }
+    tr:hover {
+        background-color: #f1f1f1;
+    }
+    .navbar{
+      width: 100%;
+      height: 80px;
+      margin: auto;
+      background-color: #2E4057;
+    }
+    .icon img{
+      padding-top: 10px;
+      margin-left: 20px;
+      width: 60px;
+      float: left;
+      height: 60px;
+      border-radius: 50%;
+    }
+    .logo{
+      color:#ff7200;
+      font-size: 50px;
+      font-family: arial;
+      padding-left: 0%;
+      float: left;
+      margin-left: 20px;
+    }
+    .menu{
+      width: 400px;
+      float: left;
+      height: 70px;
+    }
+    ul{
+      float: left;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    ul li{
+      list-style: none;
+      margin-left: 72px;
+      margin-top: 35px;
+      font-size: 15px;
+    }
+    ul li a{
+      text-decoration: none;
+      color: #fff;
+      font-family: Arial;
+      font-weight: bold;
+      transition: 0.4s ease-in-out;
+    }
+    ul li a:hover{
+      color:#5F9EA0;
+    }
+    img{
+      width: 70px;
+      height:70px;
+    }
+    li p{
+      color:#F4F4F9;
+      font-family: cursive;
+      font-size: 15px;
+      text-align: center;
+    }
+  </style>
+
+</head>
+<body>
+  <div class="navbar">
+    <div class="icon">
+      <img src="https://i.ibb.co/Jw3s4X4X/Picsart-25-04-04-10-02-42-797.jpg" alt="">
+    </div>
+    <div class="menu">
+      <ul>
+       <li><a href="/homeicon">Home</a></li>
+       <li><a href="/checkappoint">CheckAppointment</a></li>
+       <li><p>SMART <br> APPOINTMENT</p></li>
+       <li><a href="/Contact">Contact</a></li>
+       <li><a href="/doclogin">Doctor</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="appoint">
+
+    <div class="appoint-num">
+      <h1>
+        Search Appointment History by <br>entering Appointment number
+      </h1>
+    </div>
+    <form action="/Appointlist" method="POST">
+        <div class="name">
+          <input type="text" placeholder="Enter your appointment number" name="appointname" id="appointname" required minlength="1">
+        </div>
+        <div class="but">
+          <a href="#"><button type="submit"><p>Check</p></button></a>
+        </div>
+        
+    </form>
+  </div>
+  <div class="table">
+      <table>
+        
+        <thead>
+          <tr>
+            <th>S.no</th>
+            <th>Patient Name</th>
+            <th>Mobile Number</th>
+            <th>Email</th>
+            <th>Status</th>
+            <th>Remark</th>
+          </tr>
+        </thead>
+        <tbody>
+          <td>1</td>
+          <td><%= PnamE %></td>
+          <td><%= PnumbeR %></td>
+          <td><%= PemaiL %></td>
+          <td><%= StatuS %></td>
+          <td><%= Remark %></td>
+        </tbody>
+      </table>
+  </div>
+ 
+  <div class="about">
+    <div class="tec">
+      <h2>Timing</h2>
+      <p>10:30am to 7:30pm</p>
+    </div>
+    <div class="tec">
+      <h2>Email</h2>
+      <p>dams@gmail.com</p>
+    </div>
+    <div class="tec">
+      <h2>Contact</h2>
+      <p>+91 1234567890</p>
+    </div>
+    <div class="address">
+      <h2>Our Clinic</h2>
+      <p>Mundaragi Road,</p>
+      <p>Gadag - 582101</p>
+      <p>karnataka</p>
+    </div>
+  </div>
+
+</body>
+</html>

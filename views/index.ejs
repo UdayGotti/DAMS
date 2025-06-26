@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Appointment Booking System</title>
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+    }
+    body{
+    background-color:#F4F4F9 ;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+    width: 100%;
+    
+    }
+    .main{
+      width: 100%;
+      background-position: center;
+      background-size:cover;
+      height: 100vh;
+    }
+    .navbar{
+      width: 100%;
+      height: 80px;
+      margin: auto;
+      background-color: #2E4057;
+    }
+    .icon{
+      margin-left: 20px;
+      width: 400px;
+      float: left;
+      height: 70px;
+    }
+    .logo{
+      color:#ff7200;
+      font-size: 50px;
+      font-family: arial;
+      padding-left: 0%;
+      float: left;
+      margin-left: 20px;
+    }
+    .menu{
+      width: 400px;
+      float: left;
+      height: 70px;
+    }
+    ul{
+      float: left;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    ul li{
+      list-style: none;
+      margin-left: 72px;
+      margin-top: 35px;
+      font-size: 15px;
+    }
+    ul li a{
+      text-decoration: none;
+      color: #fff;
+      font-family: Arial;
+      font-weight: bold;
+      transition: 0.4s ease-in-out;
+    }
+    ul li button{
+      font-size: 15px;
+      background-color: #2E4057;
+      border: none;
+      text-decoration: none;
+      color: #fff;
+      font-family: Arial;
+      font-weight: bold;
+      transition: 0.4s ease-in-out;
+    }
+    ul li button:hover{
+      color:#5F9EA0;
+    }
+    ul li a:hover{
+      color:#5F9EA0;
+    }
+    .content{
+      width: 1200px;
+      height: auto;
+      margin-left: 50px;
+      color: #2E4057;
+      position: relative;
+    }
+    .content .par{
+      padding-left: 20px;
+      padding-bottom: 25px;
+      font-family: cursive ;
+      letter-spacing: 1.2px;
+      line-height: 30px; 
+      margin-top: 20px;
+    }
+    .content h1{
+      font-family: 'Times New Roman';
+      font-size: 50px;
+      padding-left: 15px;
+      margin-top: 5%;
+      letter-spacing: 2px;
+      color: #2E4057;
+    }
+    .content .cn{
+      width: 160px;
+      height: 40px;
+      background: #000;
+      border: none;
+      margin-bottom: 10px;
+      margin-left: 20px;
+      margin-top: 10px;
+      font-size: 18px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.4s ease;
+      color: white;
+    }
+    .content .cn a{
+      text-decoration: none;
+      color: white;
+      transition: 0.3s ease;
+    }
+    .cn:hover{
+      background-color:#CCCCCC;
+    }
+    .cn:hover a{
+      color:#2E4057;
+    }
+    .form{
+      width: 300px;
+      height: 535px;border: 2px solid rgba(255,255,255,0.2);
+      backdrop-filter: blur(20px);
+      box-shadow: 0 0 10px rgba(0 , 0 , 0 , 0.2);
+      position: absolute;
+      top: -30px;
+      left: 1000px;
+      border-radius: 10px;
+      padding: 10px;
+
+    }
+    .form h2{
+      width: 280px;
+      font-family: sans-serif;
+      text-align: center;
+      color: white;
+      font-size: 20px;
+      background-color: #2E4057;
+      border-radius: 10px;
+      margin: 2px;
+      padding: 8px;
+    }
+    .form input{
+      width: 240px;
+      height: 35px;
+      background: transparent;
+      border-bottom: 1px solid #000;
+      border-top:none;
+      border-right: none;
+      border-left: none;
+      color: #2E4057;
+      margin-top: 20px;
+      font-size: 15px;
+      letter-spacing: 1px;
+      font-family: sans-serif;
+    }
+    .form button{
+      width: 160px;
+      height: 30px;
+      left: 300px;
+      background: #000;
+      color: white;
+      border: none;
+      margin-bottom: 10px;
+      margin-left: 50px;
+      margin-top: 20px;
+      font-size: 18px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.4s ease;
+    }
+    .form button a{
+      text-decoration: none;
+      color: white;
+    }
+    .form button:hover{
+      background-color: #CCCCCC;
+      color: #2E4057;
+    }
+    .form input:focus{
+      outline: none;
+    }
+
+    ::placeholder{
+      color: #2E4057;
+      font-family: Arial;
+    };
+    .form.link{
+      font-family: Arial;
+      font-size: 17px;
+      padding: 20px;
+      text-align: center;
+    }
+    .form.link a{
+      text-decoration: none;
+      color: #ff7200;
+    }
+    .liw{
+      padding-top: 15px;
+      padding-bottom: 15px;
+      text-align: center;
+    }
+    .para{
+      padding-left: 70px;
+      padding-bottom: 150px;
+      font-family: cursive ;
+      letter-spacing: 1.2px;
+      line-height: 30px; 
+      margin-top: 40px;
+    }
+    .btn{
+      width: 160px;
+      height: 40px;
+      left: 300px;
+      background: #000;
+      border: none;
+      margin-bottom: 10px;
+      margin-left: 50px;
+      margin-top: 20px;
+      font-size: 18px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.4s ease;
+      padding-bottom: 10px;
+      padding-top: 10px;
+    }
+    .more button a{
+      text-decoration: none;
+      color: white;
+    }
+    .more button:hover{
+      background-color: #fff;
+    }
+    .more input:focus{
+      outline: none;
+    }
+    .form select{
+      width: 240px;
+      height: 35px;
+      background-color: transparent;
+      border-bottom: 1px solid #000;
+      border-top:none;
+      border-right: none;
+      border-left: none;
+      color: #2E4057;
+      margin-top: 20px;
+      font-size: 15px;
+      letter-spacing: 1px;
+      font-family: sans-serif
+    }
+    #speci{
+      color: #2E4057;
+    }
+    .form option{
+      color: #000;
+    }
+    #doc{
+      color: #fff;
+    }
+    h3{
+      margin-top: 20px;
+      width: 400px;
+    }
+    .icon img{
+      padding-top: 10px;
+      margin-left: 20px;
+      width: 60px;
+      float: left;
+      height: 60px;
+      border-radius: 50%;
+    }
+    li p{
+      color:#F4F4F9;
+      font-family: cursive;
+      font-size: 15px;
+      text-align: center;
+    }
+    .slider {
+      width: 75%;
+      height: 75%;
+            margin: 50px auto;
+            overflow: hidden;
+            position: relative;
+            border: none;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Slider Track */
+        .slider-track {
+            display: flex;
+            animation: slide 20s infinite;
+            border: none;
+        }
+
+        /* Individual Slides */
+        .slide {
+            flex: 0 0 100%;
+            position: relative;
+        }
+
+        .slide img {
+            width: 100%;
+            height: 100%;
+            border-radius: 10px;
+        }
+
+        .slide-caption {
+            position: absolute;
+            bottom: 10%;
+            left: 5%;
+            background-color: rgba(0, 0, 0, 0.5);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            font-size: 1.2em;
+        }
+
+        @keyframes slide {
+    0% {
+        transform: translateX(0%); 
+    }
+    14.28% {
+        transform: translateX(-100%); 
+    }
+    28.57% {
+        transform: translateX(-200%); 
+    }
+    42.85% {
+        transform: translateX(-300%); 
+    }
+    57.14% {
+        transform: translateX(-400%); 
+    }
+    71.42% {
+        transform: translateX(-500%); 
+    }
+    85.71% {
+        transform: translateX(-600%); 
+    }
+    100% {
+        transform: translateX(0%); 
+    }
+}
+        .marquee-container {
+            width: 100%;
+            overflow: hidden;
+            background-color: #2E4057; 
+            color: #fff; 
+            height: 40px;
+            font-size: 18px;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            border-radius: 5px;
+        }
+
+        .marquee-container {
+    width: 100%;
+    overflow: hidden;
+    background-color: #2E4057;
+    color: #fff;
+    font-size: 18px;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    border-radius: 5px;
+    margin-top: 5px;
+    }
+
+    @keyframes scroll-left {
+        from {
+            transform: translateX(100%);
+        }
+        to {
+            transform: translateX(-100%);
+        }
+    }
+  </style>
+</head>
+<body>
+  
+
+  
+<div class="main">
+  <div class="navbar">
+    <div class="icon">
+      <img src="https://i.ibb.co/Jw3s4X4X/Picsart-25-04-04-10-02-42-797.jpg" alt="">
+    </div>
+    <div class="menu">
+      <ul>
+       <li><a href="/homeicon">Home</a></li>
+       <li><a href="/checkappoint">CheckAppointment</a></li>
+       <li><p>SMART <br> APPOINTMENT</p></li>
+       <div><li><button onclick="scrollToSection('scrolldown1')">Booking</button></li></div>
+       <li><a href="/doclogin">Doctor</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="slider">
+    <div class="slider-track">
+      <div class="slide">
+        <img src="https://i.ibb.co/Lt0xx8n/IMG-20241226-WA0002.jpg" alt="">
+        <div class="slide-caption"></div>
+    </div>
+        <div class="slide">
+            <img src="https://i.ibb.co/wSkF9Lp/IMG-20241226-WA0000.jpg" alt="">
+            <div class="slide-caption"></div>
+        </div>
+        <div class="slide">
+            <img src="https://i.ibb.co/92Pmk5c/IMG-20241226-WA0001.jpg" alt="">
+            <div class="slide-caption"></div>
+        </div>
+        
+        <div class="slide">
+          <img src="https://i.ibb.co/yfKSywd/IMG-20241226-WA0004.jpg" alt="">
+          <div class="slide-caption"></div>
+      </div>
+      <div class="slide">
+        <img src="https://i.ibb.co/60bbZ9m/IMG-20241226-WA0003.jpg" alt="">
+        <div class="slide-caption"></div>
+    </div>
+        <div class="slide">
+          <img src="https://i.ibb.co/g992b4w/clinic-registration-counter-waiting-room-lobby-computer-make-checkup-appointments-with-healthcare-re.jpg" alt="">
+          <div class="slide-caption"></div>
+      </div>
+      <div class="slide">
+        <img src="https://i.ibb.co/QcsMNq8/nobody-office-with-medical-equipment-instruments.jpg" alt="">
+        <div class="slide-caption"></div>
+    </div>
+    </div>
+</div>
+
+ <div class="marquee-container">
+  <div class="marquee">
+    <marquee behavior="" direction="left">📅 Book Your Appointments Now !!</marquee> 
+  </div>
+</div>
+
+  <div class="content">
+    <h1>SMART APPOINTMENT <br><span>MANAGEMENT</span> <br> SYSTEM<br></h1>
+    <p class="par" id="scrolldown1">Book your appointment today and <br> take the first step towards better health.</p>
+    <button class="cn"><a href="/Contact">Contact us</a></button>
+    <div class="form">
+      <h2>Book an Appointment</h2>
+      <form action="/BOOK" method="POST">
+        <div class="form-group"><input type="text" placeholder="Full Name" name="fname" id="fname" required ></div>
+        <div class="form-group"><input type="tel" placeholder="PhoneNumber" required minlength="10" maxlength="10" name="phone" id="phone" ></div>
+        <div class="form-group"><input type="email" placeholder="Enter Email" required name="email" id="email"></div>
+        <div class="form-group"><input type="date" name="date" id="date"></div>
+       <div class="form-group">
+          <select id="speci" name="speci">
+            <option value="">Select Specialization</option>
+            <option value="Cardiology">Cardiology</option>
+            <option value="Endocrinology">Endocrinology</option>
+            <option value="Gastroenterology">Gastroenterology</option>
+            <option value="Hematology">Hematology</option>
+            <option value="Infectious Diseases">Infectious Diseases</option>
+            <option value="Nephrology">Nephrology</option>
+            <option value="Pulmonology">Pulmonology</option>
+            <option value="Rheumatology">Rheumatology</option>
+          </select>
+        </div>
+        <div class="form-group"><input type="time" name="time" id="time"></div>
+        <div class="form-group">
+          <select name="doct" id="doct">
+            <option value="">Select Doctor</option>
+            <option value="Amit hiremath">Amit hiremath</option>
+            <option value="Muruli">Muruli</option>
+            <option value="Adhitya">Adhitya</option>
+          </select>
+        </div>
+        <% if(locals.warn) { %>
+          <h3 style=" color: rgb(177, 61, 23);"><%= warn %></h3>
+        <% } %>
+        <a href="#"><button type="submit" class="book">Book Now</button></a>
+      </form>
+      
+
+    </div>
+  </div>
+  <div class="more">
+    <p class="para">We look forward to seeing you soon! If you have any questions or concerns,<br>
+      please don't hesitate to contact us.</p>
+  </div>
+  
+</div>
+<script>
+  // Get the slider track and slides
+  const track = document.querySelector('.slider-track');
+  const slides = document.querySelectorAll('.slide');
+  const prevButton = document.querySelector('.prev');
+  const nextButton = document.querySelector('.next');
+
+  let currentIndex = 0;
+  const totalSlides = slides.length;
+
+  // Function to update the slider position
+  function updateSlider() {
+      const offset = -currentIndex * 100;  // Move the track based on current index
+      track.style.transform = `translateX(${offset}%)`;
+  }
+
+  // Show the next slide
+  function nextSlide() {
+      currentIndex = (currentIndex + 1) % totalSlides;
+      updateSlider();
+  }
+
+  // Show the previous slide
+  function prevSlide() {
+      currentIndex = (currentIndex - 1 + totalSlides) % totalSlides;
+      updateSlider();
+  }
+
+  // Event listeners for next and previous buttons
+  nextButton.addEventListener('click', nextSlide);
+  prevButton.addEventListener('click', prevSlide);
+
+  // Auto-slide every 5 seconds
+  setInterval(nextSlide, 5000);  // Change slide every 5 seconds
+
+  // scroll down
+  function scrollToSection(sectionId) {
+      const target = document.getElementById(sectionId);
+      if (target) {
+        target.scrollIntoView({
+          behavior: 'smooth', // Smooth scrolling effect
+          block: 'start' // Align to the top of the section
+        });
+      }
+    }
+</script>
+</body>
+</html>

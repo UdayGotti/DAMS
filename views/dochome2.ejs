@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>doctor Home Page</title>
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+    }
+    body{
+    background-color:#F4F4F9 ;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+    width: 100%;
+    
+    }
+    table {
+        width: 80%;
+        margin: 20px auto;
+        border-collapse: collapse;
+        text-align: center;
+        font-family: Arial, sans-serif;
+    }
+    th, td {
+        border: 1px solid #ddd;
+        padding: 10px;
+    }
+    th {
+        background-color: #f4f4f4;
+        font-weight: bold;
+    }
+    tr:nth-child(even) {
+        background-color: #f9f9f9;
+    }
+    tr:hover {
+        background-color: #f1f1f1;
+    }
+    li .dash{
+      color:#ff7200;
+    }
+    button{
+      width: 160px;
+      height: 40px;
+      left: 300px;
+      background: #000;
+      border: none;
+      margin-bottom: 10px;
+      margin-left: 1200px;
+      margin-top: 20px;
+      font-size: 18px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.4s ease;
+      padding-bottom: 10px;
+      padding-top: 10px;
+      color: #f4f4f4;
+    }
+    button:hover{
+      background-color: #cccccc;
+      color: #111;
+    }
+    form{
+      margin-top: 50px;
+    }
+    h3{
+      color: red;
+    }
+    .navbar{
+      width: 100%;
+      height: 70px;
+      background-color: #2E4057;
+    }
+    .icon{
+      width: 400px;
+      float: left;
+      height: 70px;
+    }
+    .logo{
+      color: white;
+      font-size: 40px;
+      font-family: cursive;
+      float: left;
+      margin-top: 5px;
+      padding-top: 10px;
+    }
+    .menu{
+      width: 500px;
+      float: left;
+      height: 70px;
+    }
+    ul{
+      float: left;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    ul li{
+      list-style: none;
+      margin-left: 72px;
+      margin-top: 27px;
+      font-size: 15px;
+    }
+    ul li a{
+      text-decoration: none;
+      color: #fff;
+      font-family: Arial;
+      font-weight: bold;
+      transition: 0.4s ease-in-out;
+    }
+    ul li a:hover{
+      color:#ff7200;
+    }
+    li p{
+      color:#F4F4F9;
+      font-family: cursive;
+      font-size: 15px;
+      text-align: center;
+    }
+    .dash button{
+      font-size: 15px;
+      border: none;
+      background-color: #2E4057;
+      text-decoration: none;
+      color: #fff;
+      font-family: Arial;
+      font-weight: bold;
+      transition: 0.4s ease-in-out;
+      font-family: Arial;
+    }
+    .dash button:hover{
+      color: #ff7200;
+    }
+  </style>
+</head>
+<body>
+  <div class="navbar">
+      <div class="icon">
+        <h2 class="logo">Doctor Dashboard</h2>
+      </div>
+      <div class="menu">
+        <ul>
+        <div class="dash">
+          <form action="/dashboard" method="post">
+            <li><a href="#"></a><button type="submit">Dashboard</button></a></li>
+          </form>
+        </div>
+        <li><a href="/contact">Appointments</a></li>
+        <li><p>SMART <br> APPOINTMENT</p></li>
+        <li><a href="/checkappoint">Notification</a></li>
+        <li><a href="/doclogin">Logout</a></li>
+        </ul>
+      </div>
+    </div>
+  <form action="/update_appointment" method="post">
+      <table>
+      
+        <thead>
+          <tr>
+            <th>Appointment <br>Number</th>
+            <th>Patient Name</th>
+            <th>Mobile Number <br>& Email</th>
+            <th>Date & <br> Time</th>
+            <th>Appointment <br>Number</th>
+            <th>Status</th>
+            <th>Remark</th>
+          </tr>
+        </thead>
+        <tbody>
+          
+              <td><%= s_no %></td>
+              <td><%= PnamE %></td>
+              <td><%= PnumbeR %> and <br><%= PemaiL %></td>
+              <td><%= Date %> <br> <%= Time %></td>
+                <td><input type="number" placeholder="Number" name="number1" id="number1" required></td>
+              <td><select name="approve" id="approve" required>
+                <option value="Approved">Approved</option>
+                <option value="Cancelled">Cancelled</option>
+              </select></td>
+              <td><input type="text" placeholder="Enter Remark" required name="remark" id="remark"></td>
+            
+          
+        </tbody>
+      </table>
+      <% if(locals.warn) { %>
+        <h3 style=" color: red;"><%= warn %></h3>
+      <% } %>
+      <button type="submit">Update</button>
+    </form>
+</body>
+</html>
