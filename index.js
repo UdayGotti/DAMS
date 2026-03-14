@@ -10,7 +10,7 @@ const db = new pg.Client({
   user: 'postgres',    // replace with your PostgreSQL username
   host: 'localhost',        // database host
   database: 'appointment', // replace with your database name
-  password: '2507', // replace with your password
+  password: '1379', // replace with your password
   port: 5432,               // PostgreSQL default port
 });
 db.connect();
@@ -77,7 +77,7 @@ app.get("/docdash",(req,res) => {
 
 
 
-//doctor login page
+// login page
 
 var docuser;
 var docpass;
